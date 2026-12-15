@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sree Aadhithya N — Portfolio | Aspiring AI/ML Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Sree Aadhithya N — B.Tech AI & Data Science undergraduate, Aspiring AI/ML Engineer. Learning machines. Building solutions."
+  />
+
+  <!-- Google Fonts: Anton (Headings), Great Vibes (Script Accent), Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Paper Grain Texture Overlay -->
+  <div class="paper-grain" aria-hidden="true">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <filter id="grain-filter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain-filter)" />
+    </svg>
+  </div>
+
+  <!-- Skip to Content (Accessibility) -->
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <!-- Opening Animation Skip Control -->
+  <button
+    id="skip-intro"
+    class="skip-intro-btn"
+    type="button"
+    aria-label="Skip opening animation"
+  >
+    Skip Intro
+  </button>
+
+  <!-- Floating Scroll Progress Rail with Mini Avatar -->
+  <aside class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__track">
+      <div class="scroll-progress__fill" id="scroll-progress-fill"></div>
+      <div class="scroll-progress__avatar" id="scroll-avatar">
+        <img src="assets/photo1.png" alt="" />
+      </div>
+    </div>
+  </aside>
+
+  <main id="top">
+    <!-- =========================================================
+         1. HERO SECTION (Coral Red + Giant PORTFOLIO + Cut-out)
+         ========================================================= -->
+    <section id="hero" class="section-hero">
+      <div class="container hero__inner">
+        <header class="hero__topbar">
+          <span class="topbar-meta">PORTFOLIO</span>
+          <span class="internship-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Open to AI/ML &amp; Data Science internships
+          </span>
+        </header>
+
+        <!-- Giant Display Title with Cut-Out Overlapping -->
+        <div class="hero__stage">
+          <h1 class="hero__giant" aria-label="PORTFOLIO">
+            <span class="giant-half giant-half--cream" aria-hidden="true">
+              <span class="letter-mask"><span class="hero-letter">P</span></span>
+              <span class="letter-mask"><span class="hero-letter">O</span></span>
+              <span class="letter-mask"><span class="hero-letter">R</span></span>
+              <span class="letter-mask"><span class="hero-letter">T</span></span>
+            </span>
+            <span class="giant-half giant-half--maroon" aria-hidden="true">
+              <span class="letter-mask"><span class="hero-letter">F</span></span>
+              <span class="letter-mask"><span class="hero-letter">O</span></span>
+              <span class="letter-mask"><span class="hero-letter">L</span></span>
+              <span class="letter-mask"><span class="hero-letter">I</span></span>
+              <span class="letter-mask"><span class="hero-letter">O</span></span>
+            </span>
+          </h1>
+
+          <!-- Photo 1 Cut-out (Foreground overlapping letters) -->
+          <div class="hero__cutout-wrap" id="hero-cutout">
+            <img
+              src="assets/photo1.png"
+              alt="Portrait of Sree Aadhithya N"
+              class="hero__cutout"
+              width="720"
+              height="720"
+            />
+          </div>
+
+          <!-- Left Editorial Tagline -->
+          <div class="hero__tagline-col">
+            <p class="hero__tagline">
+              Learning<br />machines.<br />Building<br />solutions.
+            </p>
+            <span class="editorial-rule" aria-hidden="true"></span>
+          </div>
+
+          <!-- Right Identity Lockup -->
+          <div class="hero__identity-col">
+            <div class="identity-lockup">
+              <div class="name-write-wrap" id="hero-name-script">
+                <span class="hero__script-name">Sree</span>
+              </div>
+              <div class="name-write-wrap" id="hero-name-bold">
+                <span class="hero__bold-name">AADHITHYA N</span>
+              </div>
+            </div>
+            <p class="hero__role">Aspiring AI/ML Engineer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. EXPLORE MENU BAND (Diagonal Charcoal Band)
+         ========================================================= -->
+    <section id="explore" class="section-explore diagonal-band" aria-label="Explore portfolio sections">
+      <div class="container explore__grid">
+        <!-- Left Numbered Menu -->
+        <div class="explore__nav-col">
+          <div class="explore__vertical-label" aria-hidden="true">
+            <span>EXPLORE</span>
+            <span class="vertical-line"></span>
+          </div>
+          <nav class="explore__menu" aria-label="Primary sections">
+            <a href="#about" class="explore__link">
+              <span class="explore__num">01</span>
+              <span class="explore__label">ABOUT ME</span>
+            </a>
+            <a href="#skills" class="explore__link">
+              <span class="explore__num">02</span>
+              <span class="explore__label">SKILLS</span>
+            </a>
+            <a href="#projects" class="explore__link">
+              <span class="explore__num">03</span>
+              <span class="explore__label">PROJECTS</span>
+            </a>
+            <a href="#experience" class="explore__link">
+              <span class="explore__num">04</span>
+              <span class="explore__label">EXPERIENCE</span>
+            </a>
+            <a href="#education" class="explore__link">
+              <span class="explore__num">05</span>
+              <span class="explore__label">EDUCATION</span>
+            </a>
+            <a href="#contact" class="explore__link">
+              <span class="explore__num">06</span>
+              <span class="explore__label">CONTACT</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Center Script Statement over Deep Maroon Circle -->
+        <div class="explore__center-col">
+          <div class="explore__circle" aria-hidden="true"></div>
+          <p class="explore__mantra">
+            <span>Learn.</span>
+            <span>Build.</span>
+            <span>Automate.</span>
+          </p>
+        </div>
+
+        <!-- Right Discipline Tags & Wireframe Globe -->
+        <div class="explore__meta-col">
+          <ul class="explore__keywords">
+            <li>MACHINE LEARNING</li>
+            <li>DEEP LEARNING</li>
+            <li>PREDICTIVE ANALYTICS</li>
+            <li>AI APPLICATIONS</li>
+          </ul>
+          <span class="editorial-rule" aria-hidden="true"></span>
+          <div class="wireframe-globe" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-width="1.2" />
+              <ellipse cx="60" cy="60" rx="28" ry="54" stroke="currentColor" stroke-width="1.2" />
+              <line x1="6" y1="60" x2="114" y2="60" stroke="currentColor" stroke-width="1.2" />
+              <path d="M13 34 C38 42, 82 42, 107 34" stroke="currentColor" stroke-width="1.2" />
+              <path d="M13 86 C38 78, 82 78, 107 86" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+          </div>
+          <p class="explore__availability">
+            OPEN TO AI/ML &amp;<br />DATA SCIENCE INTERNSHIPS
+            <span class="badge-dot" aria-hidden="true"></span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. "HELLO I'M" / ABOUT SECTION (Warm Cream + Photo 2)
+         ========================================================= -->
+    <section id="about" class="section-about">
+      <div class="container about__grid">
+        <div class="about__text-col">
+          <p class="about__eyebrow">HELLO<br />I&rsquo;M</p>
+          <h2 class="about__name">
+            <span class="about__name-top">SREE</span>
+            <span class="about__name-bottom">AADHITHYA N</span>
+          </h2>
+          <p class="about__bio">
+            I&rsquo;m an AI &amp; Data Science undergraduate interested in Machine Learning,
+            Deep Learning, predictive analytics and AI-driven applications. I&rsquo;m building
+            projects around interview preparation, student performance analytics and
+            everyday problem-solving.
+          </p>
+        </div>
+
+        <div class="about__photo-col">
+          <!--
+            EASY PHOTO 2 SWAP:
+            Replace assets/photo2.png with your cut-out portrait,
+            or change src below to "assets/photo2.jpg".
+          -->
+          <div class="about__photo-wipe" id="photo2-wipe">
+            <img
+              id="photo2-img"
+              src="assets/photo2.png"
+              alt="Sree Aadhithya N — second portrait"
+              class="about__photo"
+              width="720"
+              height="720"
+            />
+          </div>
+
+          <div class="about__globe-accent" aria-hidden="true">
+            <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="90" cy="90" r="82" stroke="currentColor" stroke-width="1.1" />
+              <ellipse cx="90" cy="90" rx="44" ry="82" stroke="currentColor" stroke-width="1.1" />
+              <ellipse cx="90" cy="90" rx="82" ry="30" stroke="currentColor" stroke-width="1.1" />
+              <line x1="8" y1="90" x2="172" y2="90" stroke="currentColor" stroke-width="1.1" />
+              <line x1="90" y1="8" x2="90" y2="172" stroke="currentColor" stroke-width="1.1" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SKILLS SECTION (Deep Maroon Diagonal Band, Tag-Only)
+         ========================================================= -->
+    <section id="skills" class="section-skills diagonal-band">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <span class="section-num">02</span>
+          <div>
+            <p class="section-kicker">Technical Stack</p>
+            <h2 class="section-title">SKILLS</h2>
+          </div>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill-group">
+            <h3 class="skill-group__title">Programming</h3>
+            <ul class="tag-list">
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">C</li>
+              <li class="skill-tag">SQL</li>
+              <li class="skill-tag">Java (basics)</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3 class="skill-group__title">Libraries</h3>
+            <ul class="tag-list">
+              <li class="skill-tag">NumPy</li>
+              <li class="skill-tag">Pandas</li>
+              <li class="skill-tag">Matplotlib</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3 class="skill-group__title">Data</h3>
+            <ul class="tag-list">
+              <li class="skill-tag">Data Analysis</li>
+              <li class="skill-tag">Data Visualization</li>
+              <li class="skill-tag">Power BI</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3 class="skill-group__title">AI / ML</h3>
+            <ul class="tag-list">
+              <li class="skill-tag">Machine Learning fundamentals</li>
+              <li class="skill-tag">Predictive Analytics</li>
+            </ul>
+          </article>
+
+          <article class="skill-group skill-group--wide">
+            <h3 class="skill-group__title">Core</h3>
+            <ul class="tag-list">
+              <li class="skill-tag">DSA fundamentals</li>
+              <li class="skill-tag">Problem-Solving</li>
+              <li class="skill-tag">Communication</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. PROJECTS SECTION (Cream + Concept Previews)
+         ========================================================= -->
+    <section id="projects" class="section-projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">03</span>
+          <div>
+            <p class="section-kicker">Selected Work</p>
+            <h2 class="section-title">PROJECTS</h2>
+          </div>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1: AI Mock Interview System -->
+          <article class="project-card">
+            <div class="project-card__visual">
+              <span class="concept-label">Concept preview</span>
+              <svg
+                class="concept-svg"
+                viewBox="0 0 360 190"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Concept preview illustration for AI Mock Interview System"
+              >
+                <rect width="360" height="190" rx="10" fill="#242424" />
+                <rect x="20" y="20" width="320" height="150" rx="8" stroke="#520C0C" stroke-width="1.5" fill="#2B2B2B" />
+                <!-- Top prompt bar -->
+                <rect x="36" y="36" width="120" height="12" rx="6" fill="#D9443A" />
+                <circle cx="312" cy="42" r="8" fill="#520C0C" />
+                <!-- Question bubble -->
+                <rect x="36" y="64" width="210" height="36" rx="8" fill="#520C0C" />
+                <rect x="48" y="76" width="140" height="5" rx="2.5" fill="#F3EAE0" opacity="0.85" />
+                <rect x="48" y="86" width="95" height="5" rx="2.5" fill="#F3EAE0" opacity="0.55" />
+                <!-- Response & review block -->
+                <rect x="114" y="112" width="210" height="42" rx="8" fill="#F3EAE0" />
+                <rect x="128" y="124" width="150" height="5" rx="2.5" fill="#242424" opacity="0.8" />
+                <rect x="128" y="135" width="110" height="5" rx="2.5" fill="#D9443A" opacity="0.9" />
+              </svg>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="status-pill">In development</span>
+              </div>
+              <h3 class="project-card__title">AI Mock Interview System</h3>
+              <p class="project-card__desc">
+                Simulates interview questions and supports preparation and response review.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 2: EduPredict AI -->
+          <article class="project-card">
+            <div class="project-card__visual">
+              <span class="concept-label">Concept preview</span>
+              <svg
+                class="concept-svg"
+                viewBox="0 0 360 190"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Concept preview illustration for EduPredict AI"
+              >
+                <rect width="360" height="190" rx="10" fill="#520C0C" />
+                <rect x="20" y="20" width="320" height="150" rx="8" fill="#242424" />
+                <!-- Grid lines -->
+                <line x1="44" y1="54" x2="316" y2="54" stroke="#F3EAE0" stroke-opacity="0.12" />
+                <line x1="44" y1="88" x2="316" y2="88" stroke="#F3EAE0" stroke-opacity="0.12" />
+                <line x1="44" y1="122" x2="316" y2="122" stroke="#F3EAE0" stroke-opacity="0.12" />
+                <line x1="44" y1="150" x2="316" y2="150" stroke="#F3EAE0" stroke-opacity="0.25" />
+                <!-- Trend line & bars without fake numbers -->
+                <rect x="58" y="114" width="22" height="36" rx="4" fill="#520C0C" />
+                <rect x="106" y="96" width="22" height="54" rx="4" fill="#520C0C" />
+                <rect x="154" y="84" width="22" height="66" rx="4" fill="#D9443A" />
+                <rect x="202" y="72" width="22" height="78" rx="4" fill="#D9443A" />
+                <rect x="250" y="56" width="22" height="94" rx="4" fill="#F3EAE0" />
+                <path
+                  d="M69 108 L117 90 L165 78 L213 66 L261 48 L302 42"
+                  stroke="#F3EAE0"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-dasharray="5 5"
+                />
+                <circle cx="261" cy="48" r="5" fill="#D9443A" stroke="#F3EAE0" stroke-width="2" />
+                <circle cx="302" cy="42" r="5" fill="#F3EAE0" />
+              </svg>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="status-pill">In development</span>
+              </div>
+              <h3 class="project-card__title">EduPredict AI</h3>
+              <p class="project-card__desc">
+                Student performance analytics, trends and prediction.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 3: AI Problem Solver -->
+          <article class="project-card">
+            <div class="project-card__visual">
+              <span class="concept-label">Concept preview</span>
+              <svg
+                class="concept-svg"
+                viewBox="0 0 360 190"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Concept preview illustration for AI Problem Solver"
+              >
+                <rect width="360" height="190" rx="10" fill="#D9443A" />
+                <!-- Left card: Electricity bill analysis concept -->
+                <rect x="24" y="26" width="148" height="138" rx="8" fill="#242424" />
+                <path
+                  d="M98 46 L86 70 H98 L92 92 L112 64 H99 L106 46 Z"
+                  fill="#D9443A"
+                />
+                <rect x="44" y="108" width="108" height="7" rx="3.5" fill="#F3EAE0" opacity="0.85" />
+                <rect x="44" y="124" width="76" height="7" rx="3.5" fill="#F3EAE0" opacity="0.45" />
+                <rect x="44" y="140" width="90" height="7" rx="3.5" fill="#520C0C" />
+                <!-- Right card: Deadline management concept -->
+                <rect x="188" y="26" width="148" height="138" rx="8" fill="#F3EAE0" />
+                <circle cx="216" cy="58" r="9" fill="#D9443A" />
+                <rect x="234" y="54" width="80" height="7" rx="3.5" fill="#242424" />
+                <circle cx="216" cy="94" r="9" fill="#520C0C" />
+                <rect x="234" y="90" width="68" height="7" rx="3.5" fill="#242424" opacity="0.75" />
+                <circle cx="216" cy="130" r="9" stroke="#242424" stroke-width="2" />
+                <rect x="234" y="126" width="76" height="7" rx="3.5" fill="#242424" opacity="0.45" />
+              </svg>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="status-pill">In development</span>
+              </div>
+              <h3 class="project-card__title">AI Problem Solver</h3>
+              <p class="project-card__desc">
+                Concept for everyday challenges such as electricity bill analysis and
+                deadline management.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. EXPERIENCE & ACHIEVEMENTS SECTION (Charcoal Diagonal Band)
+         ========================================================= -->
+    <section id="experience" class="section-experience diagonal-band">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <span class="section-num">04</span>
+          <div>
+            <p class="section-kicker">Journey &amp; Recognition</p>
+            <h2 class="section-title">EXPERIENCE &amp; ACHIEVEMENTS</h2>
+          </div>
+        </div>
+
+        <div class="exp-ach__grid">
+          <!-- Experience Column -->
+          <div class="exp-col">
+            <h3 class="subsection-heading">Experience</h3>
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <span class="timeline-date">Feb 2026 &ndash; Present</span>
+                <h4 class="timeline-title">Intern, Tamilar Startup</h4>
+                <p class="timeline-desc">
+                  Gaining practical exposure and industry-relevant technical skills.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">Feb 2026</span>
+                <h4 class="timeline-title">Event Coordinator, AINNOVAT</h4>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">Department Activity</span>
+                <h4 class="timeline-title">Member, Department Media Club</h4>
+              </article>
+            </div>
+          </div>
+
+          <!-- Achievements Column -->
+          <div class="ach-col">
+            <h3 class="subsection-heading">Achievements</h3>
+            <ul class="achievements-list">
+              <li class="achievement-card">
+                <span class="achievement-marker" aria-hidden="true">01</span>
+                <p><strong>Best Editor Award</strong> from the department</p>
+              </li>
+              <li class="achievement-card">
+                <span class="achievement-marker" aria-hidden="true">02</span>
+                <p>Video editing and media production for <strong>Future Tech Conclave 2026</strong></p>
+              </li>
+              <li class="achievement-card">
+                <span class="achievement-marker" aria-hidden="true">03</span>
+                <p>Event videos for <strong>Vibathon</strong>, <strong>AINNOVAT</strong> and <strong>Ideathon</strong></p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. EDUCATION SECTION (Coral Red Accent Band)
+         ========================================================= -->
+    <section id="education" class="section-education">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <span class="section-num">05</span>
+          <div>
+            <p class="section-kicker">Academic Background</p>
+            <h2 class="section-title">EDUCATION</h2>
+          </div>
+        </div>
+
+        <div class="education__grid">
+          <article class="edu-card">
+            <span class="edu-card__years">2024 &ndash; 2028</span>
+            <h3 class="edu-card__degree">B.Tech AI &amp; DS</h3>
+            <p class="edu-card__school">Mahendra Engineering College, Namakkal</p>
+            <p class="edu-card__score">CGPA 8.08/10</p>
+          </article>
+
+          <article class="edu-card">
+            <span class="edu-card__years">CBSE</span>
+            <h3 class="edu-card__degree">Notre Dame of Holy Cross School (CBSE)</h3>
+            <p class="edu-card__score">Class X 75% &middot; Class XII 75%</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CONTACT FOOTER (Charcoal + Resume + Signature)
+         ========================================================= -->
+    <footer id="contact" class="section-contact">
+      <div class="container">
+        <div class="contact__top">
+          <div class="contact__intro">
+            <p class="section-kicker">06 &middot; Get In Touch</p>
+            <h2 class="contact__heading">LET&rsquo;S CONNECT</h2>
+            <p class="contact__summary">
+              Open to AI/ML &amp; Data Science internships. Based in Salem, Tamil Nadu.
+            </p>
+          </div>
+
+          <div class="contact__cta-wrap">
+            <a
+              href="assets/resume.pdf"
+              download="Sree_Aadhithya_N_Resume.pdf"
+              class="btn-resume"
+            >
+              <span>Download Resume</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__details">
+          <div class="contact__info-block">
+            <span class="contact__label">Email</span>
+            <a href="mailto:nsaadhithya106@gmail.com" class="contact__value">
+              nsaadhithya106@gmail.com
+            </a>
+          </div>
+
+          <div class="contact__info-block">
+            <span class="contact__label">Location</span>
+            <span class="contact__value">Salem, Tamil Nadu</span>
+          </div>
+
+          <div class="contact__info-block">
+            <span class="contact__label">Languages</span>
+            <span class="contact__value">Tamil, English</span>
+          </div>
+        </div>
+
+        <div class="contact__bottom">
+          <div class="contact__socials">
+            <span class="contact__connect-label">LET&rsquo;S CONNECT</span>
+            <span class="editorial-rule editorial-rule--inline" aria-hidden="true"></span>
+            <a
+              href="https://www.linkedin.com/in/sree-aadhithya-243b42364"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="LinkedIn profile"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+                />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href="https://github.com/nsaadhithya106-source"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="GitHub profile"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"
+                />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="mailto:nsaadhithya106@gmail.com"
+              class="social-link"
+              aria-label="Send email to nsaadhithya106@gmail.com"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+
+          <p class="contact__signature" aria-hidden="true">Sree Aadhithya</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
